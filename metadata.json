@@ -1,0 +1,7 @@
+{
+  "name": "ZenWave - Brainwave Meditation",
+  "description": "A professional meditation app that uses binaural beats to stimulate specific brainwave states (Delta, Theta, Alpha, Beta, Gamma) combined with ambient soundscapes and an AI meditation guide.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
